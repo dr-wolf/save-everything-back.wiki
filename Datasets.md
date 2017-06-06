@@ -29,7 +29,7 @@
 
   None
 
-* **Sample Call:**
+* **Example Call:**
 
   ```javascript
     $.ajax({
@@ -76,7 +76,7 @@
   * **Code:** 404 NOT FOUND <br />
     **Content:** `{ error : "Dataset ba951f4f-6e87-4d76-96bf-b6414161b2ed does not exists" }`
 
-* **Sample Call:**
+* **Example Call:**
 
   ```javascript
     $.ajax({
@@ -123,7 +123,7 @@
   * **Code:** 404 NOT FOUND <br />
     **Content:** `{ error : "Dataset ba951f4f-6e87-4d76-96bf-b6414161b2ed  does not exists" }`
 
-* **Sample Call:**
+* **Example Call:**
 
   ```javascript
     $.ajax({

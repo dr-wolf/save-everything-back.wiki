@@ -44,7 +44,7 @@
 
   None
 
-* **Sample Call:**
+* **Example Call:**
 
   ```javascript
     $.ajax({
@@ -109,7 +109,7 @@
   * **Code:** 404 NOT FOUND <br />
     **Content:** `{ error : "Post ab7915adbeec does not exists" }`
 
-* **Sample Call:**
+* **Example Call:**
 
   ```javascript
     $.ajax({
@@ -172,7 +172,7 @@
   * **Code:** 404 NOT FOUND <br />
     **Content:** `{ error : "Post ab7915adbeec does not exists" }`
 
-* **Sample Call:**
+* **Example Call:**
 
   ```javascript
     $.ajax({
@@ -224,7 +224,7 @@
 
   None
   
-* **Sample Call:**
+* **Example Call:**
 
   ```javascript
     $.ajax({
