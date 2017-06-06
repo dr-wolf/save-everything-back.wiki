@@ -32,7 +32,11 @@
       "metadata": {
         "payload": "example"
       },
-      "files": []
+      "files": [
+        "/ba951f4f-6e87-4d76-96bf-b6414161b2ed/ab7915adbeec/dca8f7b4d41da",
+        "/ba951f4f-6e87-4d76-96bf-b6414161b2ed/ab7915adbeec/8569abc25d478",
+        "/ba951f4f-6e87-4d76-96bf-b6414161b2ed/ab7915adbeec/ccb4d55f684a8"
+      ]
     }
     ```
  
@@ -92,7 +96,11 @@
       "metadata": {
         "payload": "example"
       },
-      "files": []
+      "files": [
+        "/ba951f4f-6e87-4d76-96bf-b6414161b2ed/ab7915adbeec/dca8f7b4d41da",
+        "/ba951f4f-6e87-4d76-96bf-b6414161b2ed/ab7915adbeec/8569abc25d478",
+        "/ba951f4f-6e87-4d76-96bf-b6414161b2ed/ab7915adbeec/ccb4d55f684a8"
+      ]
     }
     ```
     
@@ -151,7 +159,11 @@
         "key": "new payload",
         "data": [1, 2, 3]
       },
-      "files": []
+      "files": [
+        "/ba951f4f-6e87-4d76-96bf-b6414161b2ed/ab7915adbeec/dca8f7b4d41da",
+        "/ba951f4f-6e87-4d76-96bf-b6414161b2ed/ab7915adbeec/8569abc25d478",
+        "/ba951f4f-6e87-4d76-96bf-b6414161b2ed/ab7915adbeec/ccb4d55f684a8"
+      ]
     }
     ```
  
