@@ -44,14 +44,14 @@
 
   None
 
-* **Example Call:**
+* **Example:**
 
   ```javascript
     $.ajax({
       url: "/ba951f4f-6e87-4d76-96bf-b6414161b2ed/",
       dataType: "json",
       type: "POST",
-      body: {
+      data: {
         payload: "example"  
       },
       success : function(r) {
@@ -109,7 +109,7 @@
   * **Code:** 404 NOT FOUND <br />
     **Content:** `{ error : "Post ab7915adbeec does not exists" }`
 
-* **Example Call:**
+* **Example:**
 
   ```javascript
     $.ajax({
@@ -179,7 +179,7 @@
       url: "/ba951f4f-6e87-4d76-96bf-b6414161b2ed/",
       dataType: "json",
       type: "POST",
-      body: {
+      data: {
         key: "new payload",
         data: [1, 2, 3]
       },
